@@ -1,0 +1,7 @@
+project: savantenvs/astronomy
+target: fuzz-coords
+
+cmds:
+  - cmd: /mayhem/fuzz_coords
+    libfuzzer: true
+    timeout: 10

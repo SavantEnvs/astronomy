@@ -1,0 +1,7 @@
+project: savantenvs/astronomy
+target: fuzz-vector
+
+cmds:
+  - cmd: /mayhem/fuzz_vector
+    libfuzzer: true
+    timeout: 10

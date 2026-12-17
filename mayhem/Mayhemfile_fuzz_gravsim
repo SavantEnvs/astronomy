@@ -1,0 +1,7 @@
+project: savantenvs/astronomy
+target: fuzz-gravsim
+
+cmds:
+  - cmd: /mayhem/fuzz_gravsim
+    libfuzzer: true
+    timeout: 10

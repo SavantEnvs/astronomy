@@ -1,0 +1,7 @@
+project: savantenvs/astronomy
+target: fuzz-time
+
+cmds:
+  - cmd: /mayhem/fuzz_time
+    libfuzzer: true
+    timeout: 10
